@@ -1,16 +1,20 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
-public class GridCell : MonoBehaviour
-{
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
+public class GridCell : MonoBehaviour{
+    private int posX;
+    private int posY;
+    
+    public GameObject objectInGridSpace = null;
+
+    public bool isOccupied = false;
+
+    public void SetPosition(int x, int y){
+        posX = x;
+        posY = y;
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+    public Vector3Int GetPosition(){
+        return new Vector3Int(posX, posY);
     }
 }
