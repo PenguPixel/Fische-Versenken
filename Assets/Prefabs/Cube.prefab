@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 4967410875564123159}
   - component: {fileID: 8454169522449503588}
   - component: {fileID: 4761090525206107922}
+  - component: {fileID: 8586767308228871728}
   m_Layer: 0
   m_Name: Cube
   m_TagString: Untagged
@@ -112,3 +113,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &8586767308228871728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 994115323706940481}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e98cc0f166c3d04e9785bf1745fe298, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GridCell
+  objectInGridSpace: {fileID: 0}
+  isOccupied: 0

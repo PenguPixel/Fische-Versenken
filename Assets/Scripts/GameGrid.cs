@@ -45,10 +45,4 @@ public class GameGrid : MonoBehaviour{
         return new Vector3Int(x,y);
     }
     
-    // Gets the worldPos of a gridPos
-    public Vector3 GetWorldPosFromGridPos(Vector3Int gridPos){
-        float x = gridPos.x * GridSpaceSize;
-        float y = gridPos.y * GridSpaceSize;
-        return new Vector3(x, 0 ,y);
-    }
 }
