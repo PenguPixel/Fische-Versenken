@@ -11,7 +11,6 @@ public class GameGrid : MonoBehaviour{
     [SerializeField] private GameObject gridCellPrefab;
     private GameObject[,] gameGrid;
     
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         CreateGrid();
@@ -30,19 +29,22 @@ public class GameGrid : MonoBehaviour{
                 gameGrid[x,y].GetComponent<GridCell>().SetPosition(x,y);
                 gameGrid[x, y].transform.parent = transform;
                 gameGrid[x, y].gameObject.name = "Grid Space ( X: " + x.ToString() + " , Y: " + y.ToString()+")";
-                
+                gameGrid[x, y].transform.position = gridspace2Worldspace(x, y);
             }
         }
     }
     // Gets the gridPos from worldPos
     public Vector3Int GetGridPosFromWorld(Vector3 worldPosition){
-        int x = Mathf.FloorToInt(worldPosition.x / GridSpaceSize);
-        int y = Mathf.FloorToInt(worldPosition.y / GridSpaceSize);
-
-        x = Mathf.Clamp(x, 0, width);
-        y = Mathf.Clamp(y, 0, height);
-
-        return new Vector3Int(x,y);
+        Vector3 fromOrigin = worldPosition - transform.position;
+        fromOrigin /= GridSpaceSize;
+        return new Vector3Int((int)fromOrigin.x, (int)transform.position.y, (int)fromOrigin.z);
     }
-    
+
+    public Vector3 gridspace2Worldspace(int x, int y){
+        Vector3 r = Vector3.zero;
+        r.x = transform.position.x + x * GridSpaceSize;
+        r.z = transform.position.z + y * GridSpaceSize;
+        r.y = transform.position.y;
+        return r;
+    }
 }
