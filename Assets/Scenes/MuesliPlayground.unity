@@ -301,6 +301,19 @@ MonoBehaviour:
       m_Flags: 0
       m_Priority: 0
     m_Reference: {fileID: 7039518463448316347, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  UndoAction:
+    m_UseReference: 1
+    m_Action:
+      m_Name: Undo
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: a887439c-442d-486b-bf49-a3828771ec22
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+      m_Priority: 0
+    m_Reference: {fileID: 2410665907958133313, guid: 052faaac586de48259a63d0c4782560b, type: 3}
 --- !u!4 &1868737505
 Transform:
   m_ObjectHideFlags: 0
