@@ -307,6 +307,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c483450acb291d44a2c63a341c92067, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameGrid
+  GridSpaceSize: 1.15
   gridCellPrefab: {fileID: 994115323706940481, guid: 64b702b88217f95478ab144cea1f8a73, type: 3}
 --- !u!4 &754024357
 Transform:
@@ -511,6 +512,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c483450acb291d44a2c63a341c92067, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameGrid
+  GridSpaceSize: 1.15
   gridCellPrefab: {fileID: 994115323706940481, guid: 64b702b88217f95478ab144cea1f8a73, type: 3}
 --- !u!4 &1822052056
 Transform:
